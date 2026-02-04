@@ -1,0 +1,1 @@
+python /data2/DingSX_file/Users/zhangwenwen/01.project/myctophidae/software/easySFS/easySFS.py -i /data2/DingSX_file/Users/zhangwenwen/01.project/myctophidae/03.fastsimcoal2/2.easySFS/filtered_neutral.vcf -p /data2/DingSX_file/Users/zhangwenwen/01.project/myctophidae/03.fastsimcoal2/2.easySFS/ldpopfile.txt --preview -a

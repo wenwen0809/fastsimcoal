@@ -1,0 +1,19 @@
+// Priors and rules file
+// *********************
+
+[PARAMETERS]
+//#isInt? #name   #dist.#min  #max 
+//all Ns are in number of haploid individuals
+1  Nom$     logunif     100  100000   output
+1  Ndo$     logunif     100  100000   output
+1  Nra$     logunif     100  100000   output
+
+0  intensity_bot_ra$  unif  0.001   0.1   output
+0  intensity_bot_do$  unif  0.001   0.1   output
+
+0 mig_fla2ra$  logunif 0.0000001 0.01 output
+0 mig_ra2fla$  logunif 0.0000001 0.01 output
+
+
+[COMPLEX PARAMETERS]
+

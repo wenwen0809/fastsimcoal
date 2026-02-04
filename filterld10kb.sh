@@ -1,0 +1,1 @@
+vcftools --gzvcf 23samples.recode.vcf --minQ 30 --min-meanDP 10  --max-meanDP 50 --max-missing 0.8 --remove-indels --min-alleles 2 --max-alleles 2  --thin 10000  --recode --stdout  > ld10.fastsimcoal.filtered.vcf
